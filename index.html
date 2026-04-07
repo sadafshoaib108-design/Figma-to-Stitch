@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;900&amp;family=Playball&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#ec5b13",
+            "background-light": "#f8f6f6",
+            "background-dark": "#221610",
+          },
+          fontFamily: {
+            "display": ["Public Sans", "sans-serif"],
+            "cursive": ["Playball", "cursive"]
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 48;
+    }
+    .hero-text-shadow {
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body class="bg-background-light font-display text-background-dark">
+<!-- Header & Hero Section -->
+<div class="relative w-full min-h-[700px] flex flex-col bg-background-dark overflow-x-hidden">
+<!-- Navigation Overlay -->
+<header class="absolute top-0 left-0 right-0 z-20 flex items-center justify-between px-10 py-6 max-w-[1280px] mx-auto w-full">
+<div class="flex items-center gap-2 text-white">
+<h2 class="text-white text-2xl font-bold leading-tight tracking-tight font-cursive">Bean Scene</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-white text-sm font-medium hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-white text-sm font-medium hover:text-primary transition-colors" href="#">Menu</a>
+<a class="text-white text-sm font-medium hover:text-primary transition-colors" href="#">About Us</a>
+<a class="text-white text-sm font-medium hover:text-primary transition-colors" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="text-white text-sm font-medium">Login</button>
+<button class="flex min-w-[120px] cursor-pointer items-center justify-center rounded-full h-10 px-6 bg-primary text-white text-sm font-bold shadow-lg">
+          Order Now
+        </button>
+</div>
+</header>
+<!-- Hero Content -->
+<div class="relative flex-1 flex flex-col items-start justify-center px-10 max-w-[1280px] mx-auto w-full z-10 pt-20">
+<div class="max-w-2xl">
+<p class="text-white text-lg font-medium mb-2">We’ve got your morning covered with</p>
+<h1 class="text-white text-8xl font-cursive hero-text-shadow leading-none mb-6">Coffee</h1>
+<p class="text-white/80 text-lg leading-relaxed mb-8 max-w-md">
+          It is best to start your day with a cup of coffee. Discover the best flavors essentials you'll love.
+        </p>
+<button class="bg-primary text-white px-8 py-3 rounded-full font-bold text-lg hover:scale-105 transition-transform shadow-xl">
+          Order Now
+        </button>
+</div>
+</div>
+<!-- Background Image -->
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-r from-background-dark/80 to-transparent"></div>
+<img class="w-full h-full object-cover" data-alt="Close-up of freshly brewed espresso in a ceramic cup with rich crema, dark moody lighting, rustic wooden background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYpiFJn9G1Vazsv4eqNJ-t-ZlYoPCHoa7gCLILP9REAmKgjLFKbtmHez3xv_95kS6MB_-kzIdqaMkJ8hmzGqdp-EI3WXAWOpOSjEKF0C4B2b85_XUpqMrvWvneRuGzJFkqRemGtg_qtH3Efu0QzDsJuyJ1HNZ5dU-HNhyIRr-uA45zc50c6dy0HQJ2-bMskxkcmJNErcxGhHtWRynwZWnljCwTg4PuMEcbB2YCsUpSIzKQvFSL-U3HHsJ5FznsT6hNCFggjvqJ1w4"/>
+</div>
+</div>
+<!-- Discover Section -->
+<section class="max-w-[1280px] mx-auto px-10 py-24">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-background-dark mb-4">Discover the best coffee</h2>
+<p class="text-gray-600">Bean Scene is a coffee shop that provides you with quality coffee that helps boost your energy.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Product Card 1 -->
+<div class="flex flex-col items-center p-6 bg-white border border-gray-100 rounded-xl hover:shadow-2xl transition-shadow group">
+<div class="w-full h-64 mb-6 overflow-hidden rounded-lg">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Classic cappuccino with heart-shaped latte art in a white ceramic mug on a marble table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsySwXtSVE2oVaVZnREq7nnt-oKI3yxwdZQAaZoQCszLlkU9iTr0jqAntgDVjl6q98Gnfz1zBfhj4jFbX-zPibIW6BkeUf-ND9BsieWSRWlUZNLhUvpAzDKbZehq68YiZ7_-ZO9oiX35X2q3Rbum9gB-2jEnjgQUBdB5lNW87hqb-6r38-1zhRV9RjJs3DlGNHOz6g20s-RmYD73u6GtzCpMGQ1BoB5v4hKrm3Q48dF4SzzLFcrAs6RAtmBF6jcL-4B8dIIZHD2nA"/>
+</div>
+<h3 class="text-xl font-bold text-background-dark mb-1">Cappuccino</h3>
+<p class="text-gray-500 text-sm mb-4">Coffee 50% | Milk 50%</p>
+<p class="text-lg font-bold text-primary mb-4">$8.50</p>
+<button class="bg-primary text-white px-6 py-2 rounded-full font-bold text-sm">Order Now</button>
+</div>
+<!-- Product Card 2 -->
+<div class="flex flex-col items-center p-6 bg-white border border-gray-100 rounded-xl hover:shadow-2xl transition-shadow group">
+<div class="w-full h-64 mb-6 overflow-hidden rounded-lg">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A tall glass of layered cafe latte with smooth milk foam and espresso on a wooden coaster" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDwn2cjs_tqytPL1EIF5GzMNCnm2Lbj4rbZNczIFBZ9Xj7l0Ke-Sc7hVkbGojX0r1cyRRlHInU04iTWwh0ZsuFmAru7gA2xsAxbFtIW3zbAWDlqqFnA3evn1qdWxPJCA-AIV2Rw7vqxbByWRLVYyrr-pURw_7Jjxk1HWDuAH1pNE5JEWlBC7lPOrBKx4Q1p6czEwUBIhtw84IUbPsaf1Hevkw61SDGwqOkmUa3Z2me8FYbEZlhUDfcf6l7QUPDD-i8mldP3Wf_h98"/>
+</div>
+<h3 class="text-xl font-bold text-background-dark mb-1">Chai Latte</h3>
+<p class="text-gray-500 text-sm mb-4">Coffee 50% | Milk 50%</p>
+<p class="text-lg font-bold text-primary mb-4">$12.00</p>
+<button class="bg-primary text-white px-6 py-2 rounded-full font-bold text-sm">Order Now</button>
+</div>
+<!-- Product Card 3 -->
+<div class="flex flex-col items-center p-6 bg-white border border-gray-100 rounded-xl hover:shadow-2xl transition-shadow group">
+<div class="w-full h-64 mb-6 overflow-hidden rounded-lg">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A small glass of macchiato coffee showing distinct layers of coffee and milk on a dark cafe table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdLNcBkbN0PyGBCbIdDeTgLdJyoFG-y2E75xNbm7HNd9UooVE5-mE5Tv3V_dUR0lNGug3-isH3WXeB14zRbMum_HEWK-Y0-he6g7iS4gt11qyizNXW1MUkxJZLOhxwgB-COSgzqXw8EUhDeRWGrIrWHzlbBJy24IduGtaz_f3yyy1xJ79jVlS0ACT5xTwXOG0pbgqI-5BVCJVJE3Jtlope9v3IhAon5m4UUO1krOxMmWhwIw9qsavInYg61uYU-QM_hAVZJ45iVmc"/>
+</div>
+<h3 class="text-xl font-bold text-background-dark mb-1">Macchiato</h3>
+<p class="text-gray-500 text-sm mb-4">Coffee 50% | Milk 50%</p>
+<p class="text-lg font-bold text-primary mb-4">$7.00</p>
+<button class="bg-primary text-white px-6 py-2 rounded-full font-bold text-sm">Order Now</button>
+</div>
+<!-- Product Card 4 -->
+<div class="flex flex-col items-center p-6 bg-white border border-gray-100 rounded-xl hover:shadow-2xl transition-shadow group">
+<div class="w-full h-64 mb-6 overflow-hidden rounded-lg">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Rich dark espresso shot in a small ceramic cup with thick golden crema next to coffee beans" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9nJFkwOnP7k2eflqqsXmHaWgi2yGJH8do7VWQdfw2_UD1QYwNMNlJYz9-_B8zo1IDcIXzZgBVbolBtPOZMNyDkRrsU4fhXsP_R2fcWz5ICFJpUhjiidxuE1Xz-MeknXTBb_oL4XmUfyFbpTD7EUD34ifU5XUZf4wY-SCw_8j_T0eLKC-tA2KaR4Dz6Yb97oYeJLHE45jbpV3P2euTJUxW3IU9diNM1l3PIbJ3uUSkI1na8jtngmAmrCZLN2xiZJBmKbx2P_GLvOk"/>
+</div>
+<h3 class="text-xl font-bold text-background-dark mb-1">Expresso</h3>
+<p class="text-gray-500 text-sm mb-4">Coffee 50% | Milk 50%</p>
+<p class="text-lg font-bold text-primary mb-4">$15.00</p>
+<button class="bg-primary text-white px-6 py-2 rounded-full font-bold text-sm">Order Now</button>
+</div>
+</div>
+</section>
+<!-- Why Different Section -->
+<section class="bg-white py-24">
+<div class="max-w-[1280px] mx-auto px-10">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-background-dark mb-4">Why are we different?</h2>
+<p class="text-gray-600">We don’t just make your coffee, we make your day!</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="flex flex-col items-center text-center p-8 rounded-2xl bg-primary/5 hover:bg-primary/10 transition-colors">
+<div class="size-16 rounded-full bg-primary/20 flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-4xl" data-icon="coffee_bean">coffee</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Supreme Beans</h3>
+<p class="text-gray-500 text-sm">Beans that provides great taste and aroma for you.</p>
+</div>
+<div class="flex flex-col items-center text-center p-8 rounded-2xl bg-primary/5 hover:bg-primary/10 transition-colors">
+<div class="size-16 rounded-full bg-primary/20 flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-4xl" data-icon="verified">verified</span>
+</div>
+<h3 class="text-xl font-bold mb-3">High Quality</h3>
+<p class="text-gray-500 text-sm">We provide the highest quality coffee in the city.</p>
+</div>
+<div class="flex flex-col items-center text-center p-8 rounded-2xl bg-primary/5 hover:bg-primary/10 transition-colors">
+<div class="size-16 rounded-full bg-primary/20 flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-4xl" data-icon="restaurant">restaurant</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Extraordinary</h3>
+<p class="text-gray-500 text-sm">Coffee like you have never tasted before in your life.</p>
+</div>
+<div class="flex flex-col items-center text-center p-8 rounded-2xl bg-primary/5 hover:bg-primary/10 transition-colors">
+<div class="size-16 rounded-full bg-primary/20 flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-4xl" data-icon="local_shipping">local_shipping</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Affordable Price</h3>
+<p class="text-gray-500 text-sm">Our prices are fair and best for all coffee lovers.</p>
+</div>
+</div>
+<div class="mt-16 text-center">
+<p class="text-gray-600 mb-6">Great ideas start with great coffee, Let's help you achieve that</p>
+<h4 class="text-2xl font-bold text-background-dark mb-8">Get started today.</h4>
+<button class="bg-primary text-white px-10 py-3 rounded-full font-bold text-lg shadow-lg hover:bg-[#d44e10] transition-colors">
+          Join Us
+        </button>
+</div>
+</div>
+</section>
+<!-- Promotion Block Section -->
+<section class="max-w-[1280px] mx-auto px-10 py-24">
+<div class="relative overflow-hidden rounded-3xl bg-background-dark text-white p-12 md:p-24 flex flex-col md:flex-row items-center gap-12">
+<div class="flex-1 z-10">
+<h2 class="text-4xl md:text-5xl font-bold leading-tight mb-6">Get a chance to have an Amazing morning</h2>
+<p class="text-white/70 text-lg mb-8 max-w-lg">
+          We are offering you a special deal today. Order now and get 20% off your first coffee of the day.
+        </p>
+<button class="bg-primary text-white px-8 py-3 rounded-full font-bold text-lg hover:scale-105 transition-transform">
+          Order Now
+        </button>
+</div>
+<div class="flex-1 relative flex justify-center">
+<div class="relative w-80 h-80">
+<div class="absolute inset-0 bg-primary/20 rounded-full blur-3xl"></div>
+<img class="relative z-10 w-full h-full object-contain drop-shadow-2xl" data-alt="A premium disposable coffee cup with minimalist branding and steam rising against a dark backdrop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzOZrldr_S4xQ3rZOt12OL4wPJxlgWi3CVXyXmoW25QJRSjP9d0-8AMoPE-K8VOwSKQJnaCoPeSW0KkS-IKqugyWe36f8P94ggUWv0UT60Fve4GjkZaFBQAz3ttmuAm9GTd_zDyZa9DktytVxNuNVl6Si-Xn6d85iWZSFQ1Vp-Iwm8FY8_kHnt1H2W7DdALitVSlMXimCT1gqKlNbHkJGsu55THGPysvGS8PFc7UQ5gKYtAOIZ2oU3KyFktaDexlnw3aikCKIzf6E"/>
+</div>
+</div>
+<!-- Decorative Elements -->
+<div class="absolute top-0 right-0 p-8 opacity-10">
+<span class="material-symbols-outlined text-[200px]" data-icon="coffee">coffee</span>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="bg-white py-24 overflow-hidden relative">
+<div class="max-w-[1280px] mx-auto px-10 relative z-10">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-background-dark mb-4">Our coffee perfection feedback</h2>
+<p class="text-gray-600">Our customer's reviews are what makes us grow.</p>
+</div>
+<div class="flex flex-col lg:flex-row gap-8 items-center justify-center">
+<!-- Testimonial 1 -->
+<div class="bg-primary/5 p-10 rounded-2xl max-w-md border border-primary/10 relative">
+<div class="absolute -top-4 -left-4 text-primary opacity-20">
+<span class="material-symbols-outlined text-6xl" data-icon="format_quote">format_quote</span>
+</div>
+<p class="text-lg text-background-dark italic mb-8 relative z-10 leading-relaxed">
+            "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+          </p>
+<div class="flex items-center gap-4">
+<div class="size-16 rounded-xl overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a smiling middle-aged man in a professional setting, warm natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLpApOzjldC7wcT4CE-tNFLy00fHwl-0z5wSb5C0eNWiQVDjBRnKE87Lw8PcQRaMCkRvlw2qzgi-YV6WvbGE52TviXKhn9kSxrO2ijp78yHCUWmSfGKrXQB1WoSZClifyB-Ow3_xNTBXBTG8yAW2_sWRt1OTKO1brXpJ9bYepXLtkJqZbvwZFxTJgR8GL62QlINkGQ8KjW7iqYr1QV7mKfErIe2pjqlU_gtqQ-nxwI5RGqAma1eQOMCXU6s5ykMiamWNjkhhXpeGI"/>
+</div>
+<div>
+<h4 class="font-bold text-background-dark text-lg">Jonny White</h4>
+<p class="text-gray-500 text-sm">Coffee Enthusiast</p>
+</div>
+</div>
+</div>
+<!-- Navigation Buttons for Slider Placeholder -->
+<div class="flex gap-4">
+<button class="size-12 rounded-full border-2 border-primary text-primary flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<button class="size-12 rounded-full bg-primary text-white flex items-center justify-center hover:bg-[#d44e10] transition-colors">
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Subscription Footer -->
+<footer class="bg-background-dark py-24 relative overflow-hidden">
+<!-- Background Decor -->
+<div class="absolute left-0 bottom-0 opacity-5">
+<span class="material-symbols-outlined text-[300px]" data-icon="coffee_bean">coffee</span>
+</div>
+<div class="absolute right-0 top-0 opacity-5 rotate-45">
+<span class="material-symbols-outlined text-[300px]" data-icon="coffee_maker">coffee_maker</span>
+</div>
+<div class="max-w-[1280px] mx-auto px-10 relative z-10 text-center">
+<h2 class="text-4xl md:text-5xl font-bold text-white mb-6">Subscribe to get the Latest News</h2>
+<p class="text-white/60 mb-10 max-w-lg mx-auto">Don't miss out on our special offers and weekly updates on new coffee blends!</p>
+<div class="max-w-xl mx-auto flex flex-col sm:flex-row gap-4">
+<input class="flex-1 rounded-full px-8 py-4 bg-white/10 border border-white/20 text-white focus:outline-none focus:border-primary placeholder:text-white/40" placeholder="Enter your email address" type="email"/>
+<button class="bg-primary text-white px-10 py-4 rounded-full font-bold shadow-lg hover:bg-[#d44e10] transition-colors">
+          Subscribe
+        </button>
+</div>
+<div class="mt-24 grid grid-cols-1 md:grid-cols-4 gap-12 text-left">
+<div class="flex flex-col gap-6">
+<h2 class="text-white text-2xl font-cursive">Bean Scene</h2>
+<p class="text-white/60 text-sm">The best place for coffee lovers to find their perfect morning brew.</p>
+<div class="flex gap-4">
+<div class="size-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-primary transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-xl" data-icon="public">public</span>
+</div>
+<div class="size-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-primary transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-xl" data-icon="share">share</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-white font-bold mb-2">About</h4>
+<a class="text-white/60 text-sm hover:text-primary" href="#">Menu</a>
+<a class="text-white/60 text-sm hover:text-primary" href="#">Features</a>
+<a class="text-white/60 text-sm hover:text-primary" href="#">News</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-white font-bold mb-2">Company</h4>
+<a class="text-white/60 text-sm hover:text-primary" href="#">Our Team</a>
+<a class="text-white/60 text-sm hover:text-primary" href="#">Partner With Us</a>
+<a class="text-white/60 text-sm hover:text-primary" href="#">FAQ</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-white font-bold mb-2">Support</h4>
+<a class="text-white/60 text-sm hover:text-primary" href="#">Account</a>
+<a class="text-white/60 text-sm hover:text-primary" href="#">Support Center</a>
+<a class="text-white/60 text-sm hover:text-primary" href="#">Contact Us</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
